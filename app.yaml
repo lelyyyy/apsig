@@ -1,0 +1,5 @@
+kind: wasmer.io/App.v0
+name: kuliner-tebet-barat
+package: .
+scaling:
+  mode: single_concurrency
